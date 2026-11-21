@@ -1,0 +1,29 @@
+name: New skill proposal
+description: Propose a skill for an AI UX problem the library does not cover yet.
+labels: [new-skill]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Proposed skill name (kebab-case)
+      placeholder: ai-handoff-designer
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The AI UX problem
+      description: What designers of AI products struggle with today.
+    validations:
+      required: true
+  - type: textarea
+    id: produces
+    attributes:
+      label: What the skill produces
+      description: The deliverable, for example a flow, a rubric, or an audit.
+    validations:
+      required: true
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Overlap with existing skills
