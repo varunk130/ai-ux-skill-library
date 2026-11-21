@@ -241,6 +241,8 @@ We welcome contributions! To add or improve a skill:
 3. Update the `SKILL.md` in the relevant skill directory
 4. Submit a Pull Request with a description of your changes
 
+See [CONTRIBUTING.md](CONTRIBUTING.md) for full guidelines and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). For security issues, see [SECURITY.md](SECURITY.md).
+
 ---
 
 ## Related Work
