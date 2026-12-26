@@ -19,7 +19,7 @@ Personalization is not a feature - it is a **power dynamic.** The system knows t
 |---|---|---|
 | **A** | Agency Preserved | Can the user see, understand, and override every personalization decision? |
 | **D** | Data Minimized | Are you collecting only what's necessary, and being transparent about it? |
-| **A** | Alternatives Accessible | Can the user easily access non-personalized or differently-personalized views? |
+| **A** | Alternatives Accessible | Can the user easily access non-personalized or differently personalized views? |
 | **P** | Patterns Not Profiles | Are you personalizing based on behavior patterns, not invasive profiling? |
 | **T** | Tested for Fairness | Have you verified that personalization doesn't discriminate across user groups? |
 
