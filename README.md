@@ -304,5 +304,3 @@ This project is licensed under the MIT License — see [LICENSE](LICENSE) for th
 *Can be used in Claude Code, OpenAI Codex, or GitHub Copilot*
 
 </div>
-
-<sub>Released under the [MIT License](./LICENSE).</sub>
