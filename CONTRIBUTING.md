@@ -45,7 +45,7 @@ When opening an issue, please include:
 
 ## Code of conduct
 
-Participants are expected to be respectful and constructive. See `CODE_OF_CONDUCT.md` if present.
+Participants are expected to be respectful and constructive. See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 ## Questions?
 
