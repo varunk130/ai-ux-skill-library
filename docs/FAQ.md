@@ -2,7 +2,7 @@
 
 ## What is this library?
 
-A collection of skills for designing UX for AI-native products - AI agents, copilots, and AI-powered features. Each skill is a reusable contract you can invoke from Claude Code, GitHub Copilot, or any agent harness that supports the Skills format.
+A collection of skills for designing UX for AI-native products - AI agents, copilots, and AI-powered features. Each skill is a reusable contract you can invoke from Claude Code, OpenAI Codex, GitHub Copilot, or any agent harness that supports the Skills format.
 
 ## Who is this for?
 
