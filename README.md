@@ -190,7 +190,8 @@ cp -r ai-ux-skill-library/skills/ai-agent-ux ~/.claude/skills/
 # Clone this repo
 git clone https://github.com/varunk130/ai-ux-skill-library.git
 
-# Copy all skills to your GitHub Copilot instructions directory
+# Copy all skills to your GitHub Copilot skills directory
+mkdir -p .github/skills
 cp -r ai-ux-skill-library/skills/* .github/skills/
 
 # Or install a single skill
