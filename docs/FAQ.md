@@ -41,7 +41,7 @@ Yes. Fork or copy the skill file and adjust its description or instructions. Sub
 
 ## Can I contribute a new skill?
 
-Open an issue describing the skill you want to add, then submit a PR with the new contract file. See `CONTRIBUTING.md` if present for the workflow.
+Open an issue describing the skill you want to add, then submit a PR with the new contract file. See [CONTRIBUTING.md](../CONTRIBUTING.md) for the workflow.
 
 ## What if my favorite tool doesn't support skills?
 
@@ -53,4 +53,4 @@ Each skill is self-contained - the Markdown file is the implementation. For a ru
 
 ## License
 
-See `LICENSE` for details.
+See [LICENSE](../LICENSE) for details.
