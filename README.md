@@ -177,6 +177,7 @@ Each skill is a standalone `SKILL.md` file that can be installed into your Claud
 git clone https://github.com/varunk130/ai-ux-skill-library.git
 
 # Copy all skills to your Claude Code skills directory
+mkdir -p ~/.claude/skills
 cp -r ai-ux-skill-library/skills/* ~/.claude/skills/
 
 # Or install a single skill
