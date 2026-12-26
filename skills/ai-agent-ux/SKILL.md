@@ -69,7 +69,7 @@ Every consequential agent action should display a preview card with:
 | **Estimated impact** | What changes as a result | For non-trivial actions |
 | **Alternatives considered** | What else the agent could have done | When multiple valid options exist |
 | **Reversibility indicator** | Can this be undone? How? | Always |
-| **Confidence level** | How sure is the agent this is the right action? | When confidence varies |
+| **Confidence level** | How sure is the agent that this is the right action? | When confidence varies |
 
 ---
 
