@@ -9,7 +9,7 @@ Design how AI results are presented, formatted, and consumed across every output
 
 ## Core Principle
 
-AI generates output. Humans consume meaning. The gap between raw AI output and human understanding is a **design problem**, not a model problem. A brilliant AI answer poorly formatted is worse than a mediocre answer well-structured.
+AI generates output. Humans consume meaning. The gap between raw AI output and human understanding is a **design problem**, not a model problem. A brilliant AI answer poorly formatted is worse than a mediocre answer well structured.
 
 ---
 
@@ -21,7 +21,7 @@ AI generates output. Humans consume meaning. The gap between raw AI output and h
 | **E** | Easy to Scan | Can the user extract the key insight in under 5 seconds? |
 | **N** | Navigable Depth | Can the user drill into details without drowning in them upfront? |
 | **D** | Directly Actionable | Can the user act on this output without additional steps? |
-| **E** | Editable | Can the user modify, refine, or iterate on the output in-place? |
+| **E** | Editable | Can the user modify, refine, or iterate on the output in place? |
 | **R** | Reproducible | Can the user understand how to get this output again or share it? |
 
 ---
@@ -49,7 +49,7 @@ Every AI response should follow this structure (whether the output is 1 line or 
 
 | Level | What It Contains | Always Visible? | Example |
 |---|---|---|---|
-| **Headline** | The core answer in one sentence or phrase | Yes | "Your churn rate increased 12% QoQ, driven by enterprise segment." |
+| **Headline** | The core answer in one sentence or phrase | Yes | "Your churn rate increased 12% QoQ, driven by the enterprise segment." |
 | **Key Details** | Supporting information, top 3-5 points | Yes (brief) | Key drivers, affected metrics, comparison to benchmark |
 | **Evidence** | Sources, data, methodology, reasoning | Collapsed - expand on demand | Data tables, source citations, model confidence |
 | **Actions** | What the user can do next | Yes (as buttons or suggestions) | "View affected accounts" / "Generate retention plan" / "Share with team" |
@@ -87,7 +87,7 @@ Every AI response should follow this structure (whether the output is 1 line or 
 | **Copy-ready block** | User will paste code directly | Syntax highlighting + one-click copy button + language label |
 | **Diff view** | AI modified existing code | Side-by-side or inline diff showing changes |
 | **Annotated code** | Code needs explanation | Inline comments or adjacent explanation panel |
-| **Executable snippet** | Code can run in-place | Run button + output preview below the code block |
+| **Executable snippet** | Code can run in place | Run button + output preview below the code block |
 | **Multi-file output** | Change spans multiple files | Tabbed interface or file tree with per-file diffs |
 
 ### Code Output Anti-Patterns
