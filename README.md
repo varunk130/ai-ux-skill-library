@@ -215,7 +215,12 @@ cp -r ai-ux-skill-library/skills/ai-agent-ux .github/skills/
 ```
 ai-ux-skill-library/
 ├── README.md
+├── CHANGELOG.md
+├── CONTRIBUTING.md
 ├── LICENSE
+├── assets/                                  # README hero image
+├── docs/FAQ.md
+├── python_runtime/                          # Scoring helpers used by ai-ux-eval
 └── skills/
     ├── ai-conversation-architect/SKILL.md   # DIALOGUE Framework
     ├── ai-trust-transparency/SKILL.md       # GLASS Framework
@@ -229,7 +234,9 @@ ai-ux-skill-library/
     ├── ai-accessibility-audit/SKILL.md      # CLEAR Framework (Bonus, WCAG 2.2 AA)
     ├── ai-journey-mapper/SKILL.md           # PATHWAY Framework
     ├── ai-multimodal-output/SKILL.md        # RENDER Framework (Bonus)
-    └── ai-ux-eval/SKILL.md                  # RUBRIC Framework (Bonus, scored UX eval)
+    └── ai-ux-eval/
+        ├── SKILL.md                         # RUBRIC Framework (Bonus, scored UX eval)
+        └── rubric.example.json              # Worked example rubric
 ```
 
 ---
