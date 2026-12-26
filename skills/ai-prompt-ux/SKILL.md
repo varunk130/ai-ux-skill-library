@@ -88,7 +88,7 @@ The moment before the first prompt is the most critical UX moment.
 
 ---
 
-## Multi-Modal Prompt Design
+## Multimodal Prompt Design
 
 Modern AI accepts more than text. Design for all input modes:
 
@@ -101,7 +101,7 @@ Modern AI accepts more than text. Design for all input modes:
 | **URL/link** | What gets fetched, what's processed, privacy implications | Paste field with preview: "I'll read [title] - what would you like to know about it?" |
 | **Structured data** | CSV, JSON, database connections | Upload + preview table + "What would you like to analyze?" |
 
-### Multi-Modal Orchestration
+### Multimodal Orchestration
 
 When users can input multiple modes simultaneously:
 
@@ -165,7 +165,7 @@ Most good AI interactions require 2-3 iterations. Design for the refinement cycl
 |---|---|---|
 | Design input for new AI product | Prompt Input Spectrum + Empty State | Input pattern selection + empty state design |
 | Reduce "I don't know what to type" | Suggestion Systems | Pre-prompt, inline, and follow-up suggestion architecture |
-| Add multi-modal input | Multi-Modal Prompt Design table | Input mode support matrix + orchestration rules |
+| Add multimodal input | Multimodal Prompt Design table | Input mode support matrix + orchestration rules |
 | Improve prompt quality across user base | Refinement Loop patterns | Iteration flow design + refinement shortcuts |
 | Build enterprise prompt management | Prompt Library Pattern | Shared prompt library with history and analytics |
 
