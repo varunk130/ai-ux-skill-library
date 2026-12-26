@@ -29,7 +29,7 @@ Traditional journey maps track what users DO. AI journey maps must also track wh
 
 ## AI Journey Map Structure
 
-An AI journey map extends the traditional CJM with AI-specific rows:
+An AI journey map extends the traditional customer journey map (CJM) with AI-specific rows:
 
 ### Standard Rows (from traditional journey mapping)
 
