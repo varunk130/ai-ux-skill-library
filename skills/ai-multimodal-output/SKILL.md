@@ -74,7 +74,7 @@ Every AI response should follow this structure (whether the output is 1 line or 
 | Rule | Implementation | Why |
 |---|---|---|
 | Bold key numbers and conclusions | **12% increase** not "12% increase" | Users scan for emphasized content |
-| Use tables for comparisons, not prose | | Humans process tabular data 3x faster than narrative comparisons |
+| Use tables for comparisons, not prose | One row per option, one column per attribute | Humans process tabular data 3x faster than narrative comparisons |
 | Break at natural section points | New header every 3-5 paragraphs | Prevents wall-of-text fatigue |
 | Lead with the answer, not the reasoning | Answer first, then "Here's why..." | Most users want the answer; some want the reasoning |
 
