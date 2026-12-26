@@ -37,7 +37,7 @@ The #1 onboarding failure in AI products: users arrive with the **wrong mental m
 |---|---|---|---|
 | **Omniscient AI** | AI knows everything, never wrong | AI has knowledge gaps and can hallucinate | Boundary disclosure: "I work best with X. I struggle with Y." |
 | **Search Engine** | AI retrieves existing answers | AI generates novel responses (may be wrong) | Show that AI is creating, not retrieving: "Here's my analysis..." |
-| **Human Assistant** | AI understands nuance, reads between lines | AI takes instructions literally | Teach prompting: show how specific instructions improve results |
+| **Human Assistant** | AI understands nuance, reads between the lines | AI takes instructions literally | Teach prompting: show how specific instructions improve results |
 | **Magic Tool** | One prompt = perfect output | Multiple iterations usually needed | Normalize iteration: "Let's refine this together" |
 | **Infallible Calculator** | AI outputs are mathematically certain | AI outputs are probabilistic | Confidence indicators from the very first interaction |
 
@@ -156,7 +156,7 @@ When the AI produces a bad output, the onboarding isn't over - it's entering a c
 
 | Task | Framework Element | Key Deliverable |
 |---|---|---|
-| Design onboarding for new AI product | Full CALIBRATE framework | 3-Zone capability map + first 60-second flow + sandbox |
+| Design onboarding for new AI product | Full CALIBRATE framework | 3-Zone capability map + first-60-seconds flow + sandbox |
 | Fix "users don't know what it can do" | Capability Boundary (Can/Might/Can't) | Public capability map with access pattern |
 | Reduce first-session abandonment | First 60 Seconds template | Redesigned first interaction with starter prompts |
 | Handle post-failure trust recovery | Recalibration Flow | 5-step recovery sequence |
