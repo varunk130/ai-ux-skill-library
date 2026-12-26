@@ -59,7 +59,7 @@ Use this matrix to determine the appropriate UX response based on error probabil
 
 ### The Hedging Spectrum
 
-From most to least uncertain, calibrate AI language:
+From most to least certain, calibrate AI language:
 
 | Confidence Level | AI Language Pattern | Visual Signal | Example |
 |---|---|---|---|
